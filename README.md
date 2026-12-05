@@ -1,5 +1,7 @@
 # Hi, I'm Quinten! 👋
 
+## About me
+
 ### Aspiring Software Developer | ICT Student | Technology Enthusiast
 
 I'm an ICT student from Belgium with a strong interest in software development, programming and technology. I enjoy building practical projects, experimenting with hardware and software, and continuously expanding my technical knowledge.
