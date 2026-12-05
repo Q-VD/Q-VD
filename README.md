@@ -8,6 +8,11 @@ I'm an ICT student from Belgium with a strong interest in software development, 
 
 I'm particularly interested in **backend development, web development, databases, Linux and IoT**.
 
+### My hobbies
+- `Sailing`    - I give sailing lessons to people of all ages and help organize sailing races.
+- `Gliding`    - Flying without an engine, enjoying the freedom of soaring through the sky.
+- `Volleyball` - I enjoy playing volleyball, working together as a team and improving my skills.
+
 ---
 
 ## 🛠️ Technologies & Tools
